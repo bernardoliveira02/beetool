@@ -1,0 +1,295 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{21BB8283-8369-4BED-B96C-915F21576EA0}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BeeTool</RootNamespace>
+    <AssemblyName>BeeTool</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>BeeTool.ico</ApplicationIcon>
+    <StartupObject>BeeTool.My.MyApplication</StartupObject>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="MySql.Data">
+      <HintPath>D:\DRIVERS\BEETOOL\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="Reports">
+      <HintPath>D:\DRIVERS\BEETOOL\Reports.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="acesso_bd.cs" />
+    <Compile Include="acesso_bd_local.cs" />
+    <Compile Include="BeeTool.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BeeTool.Designer.cs">
+      <DependentUpon>BeeTool.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BeeTool_Admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BeeTool_Admin.Designer.cs">
+      <DependentUpon>BeeTool_Admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Chamadas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Chamadas.Designer.cs">
+      <DependentUpon>Chamadas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Computadores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Computadores.Designer.cs">
+      <DependentUpon>Computadores.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Computadores_observ.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Computadores_observ.Designer.cs">
+      <DependentUpon>Computadores_observ.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataSet1.cs" />
+    <Compile Include="Folha_Trat.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Folha_Trat.Designer.cs">
+      <DependentUpon>Folha_Trat.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Folha_Trat_J1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Folha_Trat_J1.Designer.cs">
+      <DependentUpon>Folha_Trat_J1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Folha_Trat_J2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Folha_Trat_J2.Designer.cs">
+      <DependentUpon>Folha_Trat_J2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Folha_Trat_N.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Folha_Trat_N.Designer.cs">
+      <DependentUpon>Folha_Trat_N.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Gestao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Gestao.Designer.cs">
+      <DependentUpon>Gestao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hist_Entrada_pc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hist_Entrada_pc.Designer.cs">
+      <DependentUpon>Hist_Entrada_pc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Hist_Entrada_Software.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Hist_Entrada_Software.Designer.cs">
+      <DependentUpon>Hist_Entrada_Software.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Listagens_Nocturnas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Listagens_Nocturnas.Designer.cs">
+      <DependentUpon>Listagens_Nocturnas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Material.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Material.Designer.cs">
+      <DependentUpon>Material.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Material_Hist_Mov.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Material_Hist_Mov.Designer.cs">
+      <DependentUpon>Material_Hist_Mov.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Material_Instalar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Material_Instalar.Designer.cs">
+      <DependentUpon>Material_Instalar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Material_Update.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Material_Update.Designer.cs">
+      <DependentUpon>Material_Update.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Menu_app.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Menu_app.Designer.cs">
+      <DependentUpon>Menu_app.cs</DependentUpon>
+    </Compile>
+    <Compile Include="mostrar_chamadas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="mostrar_chamadas.Designer.cs">
+      <DependentUpon>mostrar_chamadas.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Mostrar_Material_Inst.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Mostrar_Material_Inst.Designer.cs">
+      <DependentUpon>Mostrar_Material_Inst.cs</DependentUpon>
+    </Compile>
+    <Compile Include="My\MyApplication.cs" />
+    <Compile Include="My\MyComputer.cs" />
+    <Compile Include="My\MyProject.cs" />
+    <Compile Include="My\MySettings.Designer.cs">
+      <DependentUpon>MySettings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="My\MySettingsProperty.cs" />
+    <Compile Include="My\Resources\Resources.cs" />
+    <Compile Include="Papel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Papel.Designer.cs">
+      <DependentUpon>Papel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Papel_Hist_Mov.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Papel_Hist_Mov.Designer.cs">
+      <DependentUpon>Papel_Hist_Mov.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Pass_change.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Pass_change.Designer.cs">
+      <DependentUpon>Pass_change.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Sobre_BeeTool.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Sobre_BeeTool.Designer.cs">
+      <DependentUpon>Sobre_BeeTool.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Software.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Software.Designer.cs">
+      <DependentUpon>Software.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teclado.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teclado.Designer.cs">
+      <DependentUpon>Teclado.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Telef_Pdv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Telef_Pdv.Designer.cs">
+      <DependentUpon>Telef_Pdv.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Util.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Util.Designer.cs">
+      <DependentUpon>Util.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Util_sav_edit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Util_sav_edit.Designer.cs">
+      <DependentUpon>Util_sav_edit.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="BeeTool.resources" />
+    <EmbeddedResource Include="BeeTool_Admin.resources" />
+    <EmbeddedResource Include="Chamadas.resources" />
+    <EmbeddedResource Include="Computadores.resources" />
+    <EmbeddedResource Include="Computadores_observ.resources" />
+    <EmbeddedResource Include="Folha_Trat.resources" />
+    <EmbeddedResource Include="Folha_Trat_J1.resources" />
+    <EmbeddedResource Include="Folha_Trat_J2.resources" />
+    <EmbeddedResource Include="Folha_Trat_N.resources" />
+    <EmbeddedResource Include="Gestao.resources" />
+    <EmbeddedResource Include="Hist_Entrada_pc.resources" />
+    <EmbeddedResource Include="Hist_Entrada_Software.resources" />
+    <EmbeddedResource Include="Listagens_Nocturnas.resources" />
+    <EmbeddedResource Include="Login.resources" />
+    <EmbeddedResource Include="Material.resources" />
+    <EmbeddedResource Include="Material_Hist_Mov.resources" />
+    <EmbeddedResource Include="Material_Instalar.resources" />
+    <EmbeddedResource Include="Material_Update.resources" />
+    <EmbeddedResource Include="Menu_app.resources" />
+    <EmbeddedResource Include="mostrar_chamadas.resources" />
+    <EmbeddedResource Include="Mostrar_Material_Inst.resources" />
+    <EmbeddedResource Include="Papel.resources" />
+    <EmbeddedResource Include="Papel_Hist_Mov.resources" />
+    <EmbeddedResource Include="Pass_change.resources" />
+    <EmbeddedResource Include="Resources.resources" />
+    <EmbeddedResource Include="Sobre_BeeTool.resources" />
+    <EmbeddedResource Include="Software.resources" />
+    <EmbeddedResource Include="Teclado.resources" />
+    <EmbeddedResource Include="Telef_Pdv.resources" />
+    <EmbeddedResource Include="Util.resources" />
+    <EmbeddedResource Include="Util_sav_edit.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="app.manifest" />
+    <None Include="My\MySettings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>MySettings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

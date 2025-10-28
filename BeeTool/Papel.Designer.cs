@@ -1,0 +1,311 @@
+﻿namespace BeeTool
+{
+	// Token: 0x02000020 RID: 32
+	[global::Microsoft.VisualBasic.CompilerServices.DesignerGenerated]
+	public partial class Papel : global::System.Windows.Forms.Form
+	{
+		// Token: 0x060008C9 RID: 2249 RVA: 0x0005D9C0 File Offset: 0x0005BBC0
+		[global::System.Diagnostics.DebuggerNonUserCode]
+		protected override void Dispose(bool disposing)
+		{
+			try
+			{
+				bool flag = disposing && this.components != null;
+				if (flag)
+				{
+					this.components.Dispose();
+				}
+			}
+			finally
+			{
+				base.Dispose(disposing);
+			}
+		}
+
+		// Token: 0x060008CA RID: 2250 RVA: 0x0005DA10 File Offset: 0x0005BC10
+		[global::System.Diagnostics.DebuggerStepThrough]
+		private void InitializeComponent()
+		{
+			global::System.Windows.Forms.DataGridViewCellStyle DataGridViewCellStyle = new global::System.Windows.Forms.DataGridViewCellStyle();
+			global::System.Windows.Forms.DataGridViewCellStyle DataGridViewCellStyle2 = new global::System.Windows.Forms.DataGridViewCellStyle();
+			global::System.Windows.Forms.DataGridViewCellStyle DataGridViewCellStyle3 = new global::System.Windows.Forms.DataGridViewCellStyle();
+			global::System.Windows.Forms.DataGridViewCellStyle DataGridViewCellStyle4 = new global::System.Windows.Forms.DataGridViewCellStyle();
+			global::System.ComponentModel.ComponentResourceManager resources = new global::System.ComponentModel.ComponentResourceManager(typeof(global::BeeTool.Papel));
+			this.DataGridView2 = new global::System.Windows.Forms.DataGridView();
+			this.FecharHist = new global::System.Windows.Forms.Button();
+			this.PictureBox1 = new global::System.Windows.Forms.PictureBox();
+			this.DataGridView1 = new global::System.Windows.Forms.DataGridView();
+			this.GroupBoxStock = new global::System.Windows.Forms.GroupBox();
+			this.ComboBox1 = new global::System.Windows.Forms.ComboBox();
+			this.InserirPapel = new global::System.Windows.Forms.Button();
+			this.TextBox1 = new global::System.Windows.Forms.TextBox();
+			this.HistEntradas = new global::System.Windows.Forms.Button();
+			this.Label3 = new global::System.Windows.Forms.Label();
+			this.Label4 = new global::System.Windows.Forms.Label();
+			this.GroupBoxEntrada = new global::System.Windows.Forms.GroupBox();
+			this.DateTimePicker1 = new global::System.Windows.Forms.DateTimePicker();
+			this.Label1 = new global::System.Windows.Forms.Label();
+			this.CheckBox1 = new global::System.Windows.Forms.CheckBox();
+			this.ComboBox2 = new global::System.Windows.Forms.ComboBox();
+			this.RetirarPapel = new global::System.Windows.Forms.Button();
+			this.TextBox2 = new global::System.Windows.Forms.TextBox();
+			this.Label6 = new global::System.Windows.Forms.Label();
+			this.Label5 = new global::System.Windows.Forms.Label();
+			this.HistSaidas = new global::System.Windows.Forms.Button();
+			this.GroupBoxSaida = new global::System.Windows.Forms.GroupBox();
+			((global::System.ComponentModel.ISupportInitialize)this.DataGridView2).BeginInit();
+			((global::System.ComponentModel.ISupportInitialize)this.PictureBox1).BeginInit();
+			((global::System.ComponentModel.ISupportInitialize)this.DataGridView1).BeginInit();
+			this.GroupBoxStock.SuspendLayout();
+			this.GroupBoxEntrada.SuspendLayout();
+			this.GroupBoxSaida.SuspendLayout();
+			base.SuspendLayout();
+			this.DataGridView2.AllowUserToAddRows = false;
+			this.DataGridView2.AllowUserToDeleteRows = false;
+			this.DataGridView2.AllowUserToResizeColumns = false;
+			this.DataGridView2.AllowUserToResizeRows = false;
+			this.DataGridView2.BackgroundColor = global::System.Drawing.SystemColors.ButtonFace;
+			this.DataGridView2.BorderStyle = global::System.Windows.Forms.BorderStyle.None;
+			DataGridViewCellStyle.Alignment = global::System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+			DataGridViewCellStyle.BackColor = global::System.Drawing.Color.Gainsboro;
+			DataGridViewCellStyle.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 8.25f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			DataGridViewCellStyle.ForeColor = global::System.Drawing.SystemColors.WindowText;
+			DataGridViewCellStyle.SelectionBackColor = global::System.Drawing.SystemColors.Highlight;
+			DataGridViewCellStyle.SelectionForeColor = global::System.Drawing.SystemColors.HighlightText;
+			DataGridViewCellStyle.WrapMode = global::System.Windows.Forms.DataGridViewTriState.True;
+			this.DataGridView2.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle;
+			this.DataGridView2.ColumnHeadersHeightSizeMode = global::System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+			this.DataGridView2.Cursor = global::System.Windows.Forms.Cursors.Default;
+			this.DataGridView2.EditMode = global::System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
+			this.DataGridView2.Location = new global::System.Drawing.Point(41, 256);
+			this.DataGridView2.Name = "DataGridView2";
+			DataGridViewCellStyle2.Alignment = global::System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+			DataGridViewCellStyle2.BackColor = global::System.Drawing.SystemColors.Control;
+			DataGridViewCellStyle2.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 8.25f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			DataGridViewCellStyle2.ForeColor = global::System.Drawing.SystemColors.WindowText;
+			DataGridViewCellStyle2.SelectionBackColor = global::System.Drawing.SystemColors.ControlLight;
+			DataGridViewCellStyle2.SelectionForeColor = global::System.Drawing.SystemColors.HighlightText;
+			DataGridViewCellStyle2.WrapMode = global::System.Windows.Forms.DataGridViewTriState.True;
+			this.DataGridView2.RowHeadersDefaultCellStyle = DataGridViewCellStyle2;
+			this.DataGridView2.RowHeadersVisible = false;
+			this.DataGridView2.ScrollBars = global::System.Windows.Forms.ScrollBars.Vertical;
+			this.DataGridView2.Size = new global::System.Drawing.Size(391, 153);
+			this.DataGridView2.TabIndex = 6;
+			this.FecharHist.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 12f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.FecharHist.Location = new global::System.Drawing.Point(447, 256);
+			this.FecharHist.Name = "FecharHist";
+			this.FecharHist.Size = new global::System.Drawing.Size(107, 48);
+			this.FecharHist.TabIndex = 0;
+			this.FecharHist.Text = "FECHAR HISTÓRICO";
+			this.FecharHist.UseVisualStyleBackColor = true;
+			this.PictureBox1.BackgroundImage = global::BeeTool.My.Resources.Resources.papel_transparent;
+			this.PictureBox1.BackgroundImageLayout = global::System.Windows.Forms.ImageLayout.Stretch;
+			this.PictureBox1.Location = new global::System.Drawing.Point(516, 285);
+			this.PictureBox1.Name = "PictureBox1";
+			this.PictureBox1.Size = new global::System.Drawing.Size(197, 124);
+			this.PictureBox1.TabIndex = 12;
+			this.PictureBox1.TabStop = false;
+			this.DataGridView1.AllowUserToAddRows = false;
+			this.DataGridView1.AllowUserToDeleteRows = false;
+			this.DataGridView1.AllowUserToResizeColumns = false;
+			this.DataGridView1.AllowUserToResizeRows = false;
+			this.DataGridView1.AutoSizeColumnsMode = global::System.Windows.Forms.DataGridViewAutoSizeColumnsMode.AllCells;
+			this.DataGridView1.AutoSizeRowsMode = global::System.Windows.Forms.DataGridViewAutoSizeRowsMode.DisplayedCells;
+			this.DataGridView1.BackgroundColor = global::System.Drawing.SystemColors.ButtonFace;
+			this.DataGridView1.BorderStyle = global::System.Windows.Forms.BorderStyle.None;
+			DataGridViewCellStyle3.Alignment = global::System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+			DataGridViewCellStyle3.BackColor = global::System.Drawing.Color.Gainsboro;
+			DataGridViewCellStyle3.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 15.75f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			DataGridViewCellStyle3.ForeColor = global::System.Drawing.SystemColors.WindowText;
+			DataGridViewCellStyle3.SelectionBackColor = global::System.Drawing.SystemColors.Highlight;
+			DataGridViewCellStyle3.SelectionForeColor = global::System.Drawing.SystemColors.HighlightText;
+			DataGridViewCellStyle3.WrapMode = global::System.Windows.Forms.DataGridViewTriState.True;
+			this.DataGridView1.ColumnHeadersDefaultCellStyle = DataGridViewCellStyle3;
+			this.DataGridView1.ColumnHeadersHeightSizeMode = global::System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+			this.DataGridView1.Cursor = global::System.Windows.Forms.Cursors.Default;
+			this.DataGridView1.EditMode = global::System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
+			this.DataGridView1.Location = new global::System.Drawing.Point(29, 30);
+			this.DataGridView1.Name = "DataGridView1";
+			DataGridViewCellStyle4.Alignment = global::System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+			DataGridViewCellStyle4.BackColor = global::System.Drawing.SystemColors.Control;
+			DataGridViewCellStyle4.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 15.75f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			DataGridViewCellStyle4.ForeColor = global::System.Drawing.SystemColors.WindowText;
+			DataGridViewCellStyle4.SelectionBackColor = global::System.Drawing.SystemColors.ControlLight;
+			DataGridViewCellStyle4.SelectionForeColor = global::System.Drawing.SystemColors.HighlightText;
+			DataGridViewCellStyle4.WrapMode = global::System.Windows.Forms.DataGridViewTriState.True;
+			this.DataGridView1.RowHeadersDefaultCellStyle = DataGridViewCellStyle4;
+			this.DataGridView1.RowHeadersVisible = false;
+			this.DataGridView1.Size = new global::System.Drawing.Size(272, 180);
+			this.DataGridView1.TabIndex = 1;
+			this.GroupBoxStock.Controls.Add(this.DataGridView1);
+			this.GroupBoxStock.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 15.75f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.GroupBoxStock.Location = new global::System.Drawing.Point(12, 12);
+			this.GroupBoxStock.Name = "GroupBoxStock";
+			this.GroupBoxStock.Size = new global::System.Drawing.Size(330, 223);
+			this.GroupBoxStock.TabIndex = 5;
+			this.GroupBoxStock.TabStop = false;
+			this.GroupBoxStock.Text = "Papel existente em Stock :";
+			this.ComboBox1.DropDownStyle = global::System.Windows.Forms.ComboBoxStyle.DropDownList;
+			this.ComboBox1.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 12f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.ComboBox1.Location = new global::System.Drawing.Point(12, 58);
+			this.ComboBox1.Name = "ComboBox1";
+			this.ComboBox1.Size = new global::System.Drawing.Size(100, 28);
+			this.ComboBox1.TabIndex = 2;
+			this.InserirPapel.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 12f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.InserirPapel.Location = new global::System.Drawing.Point(231, 54);
+			this.InserirPapel.Name = "InserirPapel";
+			this.InserirPapel.Size = new global::System.Drawing.Size(107, 35);
+			this.InserirPapel.TabIndex = 4;
+			this.InserirPapel.Text = "INSERIR";
+			this.InserirPapel.UseVisualStyleBackColor = true;
+			this.TextBox1.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 14.25f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.TextBox1.Location = new global::System.Drawing.Point(130, 57);
+			this.TextBox1.MaxLength = 2;
+			this.TextBox1.Name = "TextBox1";
+			this.TextBox1.Size = new global::System.Drawing.Size(92, 29);
+			this.TextBox1.TabIndex = 3;
+			this.HistEntradas.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 12f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.HistEntradas.Location = new global::System.Drawing.Point(12, 110);
+			this.HistEntradas.Name = "HistEntradas";
+			this.HistEntradas.Size = new global::System.Drawing.Size(326, 35);
+			this.HistEntradas.TabIndex = 5;
+			this.HistEntradas.Text = "HISTÓRICO DE ENTRADAS";
+			this.HistEntradas.UseVisualStyleBackColor = true;
+			this.Label3.AutoSize = true;
+			this.Label3.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 12f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.Label3.Location = new global::System.Drawing.Point(20, 32);
+			this.Label3.Name = "Label3";
+			this.Label3.Size = new global::System.Drawing.Size(83, 20);
+			this.Label3.TabIndex = 0;
+			this.Label3.Text = "Tipo Papel";
+			this.Label4.AutoSize = true;
+			this.Label4.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 12f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.Label4.Location = new global::System.Drawing.Point(130, 32);
+			this.Label4.Name = "Label4";
+			this.Label4.Size = new global::System.Drawing.Size(92, 20);
+			this.Label4.TabIndex = 1;
+			this.Label4.Text = "Quantidade";
+			this.GroupBoxEntrada.Controls.Add(this.Label4);
+			this.GroupBoxEntrada.Controls.Add(this.Label3);
+			this.GroupBoxEntrada.Controls.Add(this.HistEntradas);
+			this.GroupBoxEntrada.Controls.Add(this.TextBox1);
+			this.GroupBoxEntrada.Controls.Add(this.InserirPapel);
+			this.GroupBoxEntrada.Controls.Add(this.ComboBox1);
+			this.GroupBoxEntrada.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 15.75f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.GroupBoxEntrada.Location = new global::System.Drawing.Point(348, 77);
+			this.GroupBoxEntrada.Name = "GroupBoxEntrada";
+			this.GroupBoxEntrada.Size = new global::System.Drawing.Size(351, 158);
+			this.GroupBoxEntrada.TabIndex = 4;
+			this.GroupBoxEntrada.TabStop = false;
+			this.GroupBoxEntrada.Text = "Entrada de Papel :";
+			this.DateTimePicker1.CalendarFont = new global::System.Drawing.Font("Microsoft Sans Serif", 9.75f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.DateTimePicker1.Enabled = false;
+			this.DateTimePicker1.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 9.75f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.DateTimePicker1.Location = new global::System.Drawing.Point(427, 23);
+			this.DateTimePicker1.Name = "DateTimePicker1";
+			this.DateTimePicker1.Size = new global::System.Drawing.Size(272, 22);
+			this.DateTimePicker1.TabIndex = 1;
+			this.Label1.AutoSize = true;
+			this.Label1.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 12f, global::System.Drawing.FontStyle.Bold, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.Label1.Location = new global::System.Drawing.Point(369, 25);
+			this.Label1.Name = "Label1";
+			this.Label1.Size = new global::System.Drawing.Size(58, 20);
+			this.Label1.TabIndex = 0;
+			this.Label1.Text = "Data :";
+			this.CheckBox1.AutoSize = true;
+			this.CheckBox1.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 9.75f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.CheckBox1.Location = new global::System.Drawing.Point(587, 51);
+			this.CheckBox1.Name = "CheckBox1";
+			this.CheckBox1.RightToLeft = global::System.Windows.Forms.RightToLeft.Yes;
+			this.CheckBox1.Size = new global::System.Drawing.Size(112, 20);
+			this.CheckBox1.TabIndex = 2;
+			this.CheckBox1.Text = "Modificar data";
+			this.CheckBox1.UseVisualStyleBackColor = true;
+			this.ComboBox2.DropDownStyle = global::System.Windows.Forms.ComboBoxStyle.DropDownList;
+			this.ComboBox2.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 12f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.ComboBox2.Location = new global::System.Drawing.Point(12, 58);
+			this.ComboBox2.Name = "ComboBox2";
+			this.ComboBox2.Size = new global::System.Drawing.Size(100, 28);
+			this.ComboBox2.TabIndex = 2;
+			this.RetirarPapel.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 12f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.RetirarPapel.Location = new global::System.Drawing.Point(231, 54);
+			this.RetirarPapel.Name = "RetirarPapel";
+			this.RetirarPapel.Size = new global::System.Drawing.Size(107, 35);
+			this.RetirarPapel.TabIndex = 4;
+			this.RetirarPapel.Text = "RETIRAR";
+			this.RetirarPapel.UseVisualStyleBackColor = true;
+			this.TextBox2.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 14.25f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.TextBox2.Location = new global::System.Drawing.Point(130, 57);
+			this.TextBox2.MaxLength = 2;
+			this.TextBox2.Name = "TextBox2";
+			this.TextBox2.Size = new global::System.Drawing.Size(92, 29);
+			this.TextBox2.TabIndex = 3;
+			this.Label6.AutoSize = true;
+			this.Label6.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 12f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.Label6.Location = new global::System.Drawing.Point(20, 32);
+			this.Label6.Name = "Label6";
+			this.Label6.Size = new global::System.Drawing.Size(83, 20);
+			this.Label6.TabIndex = 0;
+			this.Label6.Text = "Tipo Papel";
+			this.Label5.AutoSize = true;
+			this.Label5.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 12f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.Label5.Location = new global::System.Drawing.Point(130, 32);
+			this.Label5.Name = "Label5";
+			this.Label5.Size = new global::System.Drawing.Size(92, 20);
+			this.Label5.TabIndex = 1;
+			this.Label5.Text = "Quantidade";
+			this.HistSaidas.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 12f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.HistSaidas.Location = new global::System.Drawing.Point(12, 105);
+			this.HistSaidas.Name = "HistSaidas";
+			this.HistSaidas.Size = new global::System.Drawing.Size(326, 35);
+			this.HistSaidas.TabIndex = 5;
+			this.HistSaidas.Text = "HISTÓRICO DE SAIDAS";
+			this.HistSaidas.UseVisualStyleBackColor = true;
+			this.GroupBoxSaida.Controls.Add(this.HistSaidas);
+			this.GroupBoxSaida.Controls.Add(this.Label5);
+			this.GroupBoxSaida.Controls.Add(this.Label6);
+			this.GroupBoxSaida.Controls.Add(this.TextBox2);
+			this.GroupBoxSaida.Controls.Add(this.RetirarPapel);
+			this.GroupBoxSaida.Controls.Add(this.ComboBox2);
+			this.GroupBoxSaida.Font = new global::System.Drawing.Font("Microsoft Sans Serif", 15.75f, global::System.Drawing.FontStyle.Regular, global::System.Drawing.GraphicsUnit.Point, 0);
+			this.GroupBoxSaida.Location = new global::System.Drawing.Point(348, 77);
+			this.GroupBoxSaida.Name = "GroupBoxSaida";
+			this.GroupBoxSaida.Size = new global::System.Drawing.Size(351, 158);
+			this.GroupBoxSaida.TabIndex = 0;
+			this.GroupBoxSaida.TabStop = false;
+			this.GroupBoxSaida.Text = "Saida de Papel :";
+			base.AutoScaleDimensions = new global::System.Drawing.SizeF(6f, 13f);
+			base.AutoScaleMode = global::System.Windows.Forms.AutoScaleMode.Font;
+			this.BackColor = global::System.Drawing.Color.Gainsboro;
+			base.ClientSize = new global::System.Drawing.Size(711, 435);
+			base.Controls.Add(this.FecharHist);
+			base.Controls.Add(this.GroupBoxSaida);
+			base.Controls.Add(this.DataGridView2);
+			base.Controls.Add(this.CheckBox1);
+			base.Controls.Add(this.Label1);
+			base.Controls.Add(this.DateTimePicker1);
+			base.Controls.Add(this.GroupBoxEntrada);
+			base.Controls.Add(this.GroupBoxStock);
+			base.Controls.Add(this.PictureBox1);
+			base.FormBorderStyle = global::System.Windows.Forms.FormBorderStyle.FixedSingle;
+			base.Icon = (global::System.Drawing.Icon)resources.GetObject("$this.Icon");
+			base.MaximizeBox = false;
+			base.Name = "Papel";
+			base.StartPosition = global::System.Windows.Forms.FormStartPosition.CenterScreen;
+			this.Text = "Papel";
+			((global::System.ComponentModel.ISupportInitialize)this.DataGridView2).EndInit();
+			((global::System.ComponentModel.ISupportInitialize)this.PictureBox1).EndInit();
+			((global::System.ComponentModel.ISupportInitialize)this.DataGridView1).EndInit();
+			this.GroupBoxStock.ResumeLayout(false);
+			this.GroupBoxEntrada.ResumeLayout(false);
+			this.GroupBoxEntrada.PerformLayout();
+			this.GroupBoxSaida.ResumeLayout(false);
+			this.GroupBoxSaida.PerformLayout();
+			base.ResumeLayout(false);
+			base.PerformLayout();
+		}
+
+		// Token: 0x0400042F RID: 1071
+		private global::System.ComponentModel.IContainer components;
+	}
+}
